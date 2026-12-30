@@ -3,7 +3,13 @@
 class HomeController extends Controller
 {
     public function index()
-    {
-        $this->view('Home/index', ['title' => 'Danh mục sách']);
-    }
+{
+    $book = new Book();
+    $books = $book->getAllBooks();
+
+    $this->view('Home/index', [
+        'title' => 'Danh mục sách',
+        'books' => $books,
+    ]);
+}
 }
