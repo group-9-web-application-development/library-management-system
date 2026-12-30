@@ -28,11 +28,7 @@ $router = new Router();
 $router->get('/', [HomeController::class, 'index']);
 $router->get('/public/index.php', [HomeController::class, 'index']);
 $router->get('/books', [BookController::class, 'index']);
-
-$router->get('/login', [AuthController::class, 'login']);
-$router->get('/register', [AuthController::class, 'register']);
-$router->post('/register', [AuthController::class, 'register']);
-
+$router->get('/books/detail', [BookController::class, 'detail']);
 
 $requestPath = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 if (BASE_URL !== '' && strpos($requestPath, BASE_URL) === 0) {

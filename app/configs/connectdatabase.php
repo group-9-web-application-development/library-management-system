@@ -1,7 +1,7 @@
 <?php
 
 $host = 'localhost';
-$dbname = 'data.sql';
+$dbname = 'library_db';
 $username = 'root';
 $password = '';
 
