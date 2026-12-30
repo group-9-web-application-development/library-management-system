@@ -86,13 +86,19 @@
 
                 </span>
 
-                <a href="<?= e(BASE_URL) ?>/auth/logout"
-                   class="btn rounded-pill px-3 fw-bold"
-                   style="background-color: white; color: #101e4b;">
+            <form action="<?= e(BASE_URL) ?>/logout"
+                method="POST"
+                onsubmit="return confirm('Are you sure you want to log out of the system?');">
+                <button type="submit"
+                        class="btn rounded-pill px-3 fw-bold"
+                        style="background-color: white; color: #101e4b;">
 
                     Logout
 
-                </a>
+                </button>
+
+            </form>
+            
 
 
             <?php else: ?>
