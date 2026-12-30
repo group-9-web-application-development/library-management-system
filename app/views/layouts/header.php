@@ -1,4 +1,6 @@
-
+<?php
+$autoOpenRegisterModal = isset($_GET['openRegister']) && $_GET['openRegister'] === '1';
+?>
 <!doctype html>
 <html lang="vi">
 <head>
@@ -122,13 +124,13 @@
 
                 </a>
 
-                <a href="<?= e(BASE_URL) ?>/auth/register"
-                   class="btn rounded-pill px-3 fw-bold"
-                   style="background-color: white; color: #101e4b;">
-
+                <button type="button"
+                        class="btn rounded-pill px-3 fw-bold"
+                        style="background-color: white; color: #101e4b;"
+                        data-bs-toggle="modal"
+                        data-bs-target="#registerModal">
                     Sign Up
-
-                </a>
+                </button>
 
             <?php endif; ?>
 
@@ -137,5 +139,29 @@
     </div>
 
 </header>
+<?php if (!isset($_SESSION['user_id'])): ?>
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-warning-subtle rounded-4 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body px-4 pt-0 pb-4">
+                    <?php require APP_ROOT . '/views/auth/register-form.php'; ?>
+                </div>
+            </div>
+        </div>
+    </div>
+<?php endif; ?>
+<?php if ($autoOpenRegisterModal && !isset($_SESSION['user_id'])): ?>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var modal = document.getElementById('registerModal');
+            if (modal && window.bootstrap) {
+                window.bootstrap.Modal.getOrCreateInstance(modal).show();
+            }
+        });
+    </script>
+<?php endif; ?>
 </body>
 </html>

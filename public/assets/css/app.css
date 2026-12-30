@@ -87,8 +87,8 @@ input, select {
 table { border-collapse: collapse; width: 100%; }
 th, td { border-bottom: 1px solid var(--line); padding: .7rem; text-align: left; }
 .badge { background: #e7edf5; border-radius: 999px; display: inline-block; padding: .2rem .65rem; }
-.modal { align-items: center; background: #0008; inset: 0; justify-content: center; padding: 1rem; position: fixed; }
-.modal:not([hidden]) { display: flex; }
+.modal:not(.fade) { align-items: center; background: #0008; inset: 0; justify-content: center; padding: 1rem; position: fixed; }
+.modal:not(.fade):not([hidden]) { display: flex; }
 .modal-card { background: white; border-radius: 12px; max-width: 520px; padding: 1.5rem; position: relative; width: 100%; }
 .modal-close { background: none; border: 0; cursor: pointer; font-size: 1.5rem; position: absolute; right: 1rem; top: .5rem; }
 .toast { background: var(--navy); border-radius: 8px; color: white; margin: 1rem 0; padding: .8rem 1rem; }

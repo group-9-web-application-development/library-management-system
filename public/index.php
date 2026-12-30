@@ -26,11 +26,13 @@ require_once APP_ROOT . '/core/Router.php';
 
 $router = new Router();
 $router->get('/', [HomeController::class, 'index']);
+$router->get('/public/index.php', [HomeController::class, 'index']);
 $router->get('/books', [BookController::class, 'index']);
 $router->get('/books/detail', [BookController::class, 'detail']);
 
 $router->get('/login', [AuthController::class, 'login']);
 $router->get('/register', [AuthController::class, 'register']);
+$router->post('/register', [AuthController::class, 'register']);
 $router->post('/logout', [AuthController::class, 'logout']);
 
 $router->get('/borrow/slip', [BorrowController::class, 'slip']);
