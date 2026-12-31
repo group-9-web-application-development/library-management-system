@@ -116,13 +116,11 @@ $autoOpenRegisterModal = isset($_GET['openRegister']) && $_GET['openRegister'] =
 
                 </a>
 
-                <a href="<?= e(BASE_URL) ?>/auth/login"
-                   class="btn rounded-pill px-3 text-white"
-                   style="border: 2px solid #8791ae;">
-
-                    Sign In
-
-                </a>
+                <a href="<?= e(BASE_URL) ?>/login"
+   class="btn rounded-pill px-3 text-white"
+   style="border: 2px solid #8791ae;">
+    Sign In
+</a>
 
                 <button type="button"
                         class="btn rounded-pill px-3 fw-bold"
@@ -147,8 +145,7 @@ $autoOpenRegisterModal = isset($_GET['openRegister']) && $_GET['openRegister'] =
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body px-4 pt-0 pb-4">
-                    <?php require APP_ROOT . '/views/auth/register-form.php'; ?>
-                </div>
+<?php require APP_ROOT . '/views/auth/register.php'; ?>                </div>
             </div>
         </div>
     </div>

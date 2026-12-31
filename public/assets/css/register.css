@@ -1,0 +1,206 @@
+#registerModal .modal-dialog {
+    max-width: 440px;
+}
+
+#registerModal .modal-content {
+    background: transparent;
+    border: 0;
+    box-shadow: none !important;
+}
+
+#registerModal .modal-header {
+    display: none;
+}
+
+#registerModal .modal-body {
+    padding: 0 !important;
+}
+
+.register-page {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+    color: #10234c;
+    font-family: Arial, sans-serif;
+}
+
+.register-page * {
+    box-sizing: border-box;
+}
+
+.register-box {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    padding: 46px 28px 25px;
+    background: #fff;
+    border: 1px solid #e5dcc0;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.register-close {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    color: #10234c;
+    font-size: 24px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.register-title {
+    margin: 0 0 5px;
+    color: #10234c;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.register-subtitle {
+    margin: 0 0 18px;
+    color: #34435e;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.register-field {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 13px;
+}
+
+.register-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #10234c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.register-field span {
+    color: #c92b31;
+}
+
+.register-field input {
+    display: block;
+    width: 100%;
+    height: 40px;
+    margin: 0;
+    padding: 0 12px;
+    color: #243858;
+    background: #fff;
+    border: 1px solid #e1d8b7;
+    border-radius: 13px;
+    font: inherit;
+    font-size: 13px;
+}
+
+.register-field input::placeholder {
+    color: #65738c;
+    opacity: 1;
+}
+
+.register-field input:focus {
+    border-color: #a99b68;
+    outline: 2px solid rgba(16, 35, 76, 0.12);
+}
+
+.register-row {
+    display: flex;
+    gap: 12px;
+}
+
+.register-agree {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 1px;
+    color: #263958;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.register-agree input {
+    flex: 0 0 14px;
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    padding: 0;
+    accent-color: #10234c;
+}
+
+.register-agree label {
+    margin: 0;
+}
+
+.register-page a {
+    color: #10234c;
+    font-weight: 700;
+}
+
+.register-agree a {
+    text-decoration: none;
+}
+
+.register-button {
+    width: 100%;
+    height: 40px;
+    margin-top: 14px;
+    color: #10234c;
+    background: #f4eb12;
+    border: 0;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.register-button:hover {
+    background: #e9df08;
+}
+
+.register-signin {
+    margin: 15px 0 0;
+    color: #34435e;
+    font-size: 13px;
+    text-align: center;
+}
+
+.register-success,
+.register-error {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.register-success {
+    color: #13652f;
+    background: #e7f6ec;
+}
+
+.register-error {
+    color: #a32117;
+    background: #fdecea;
+}
+
+.register-error ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+@media (max-width: 400px) {
+    .register-box {
+        padding: 44px 20px 22px;
+    }
+
+    .register-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

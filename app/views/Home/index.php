@@ -1,3 +1,4 @@
+
 <section class="px-3 py-3" style="background-color: #fff58a;">
     <h1 class="h2 fw-bold mb-1" style="color: #101e4b;">
         Discover a World of Knowledge
@@ -58,6 +59,7 @@
         <p class="eyebrow">Catalog</p>
         <h2>Featured Books</h2>
     </div>
+
 </section>
 <div class="container-fluid px-3 py-3" style="background-color: #fbfaf3;">
     <div class="row g-3">
